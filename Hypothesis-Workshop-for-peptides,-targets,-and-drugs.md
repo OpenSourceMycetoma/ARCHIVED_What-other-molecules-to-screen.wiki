@@ -79,7 +79,7 @@ TO DO:
 - Genetic or pharmacological analysis to see if an iron sidrophore importer exists in _M. mycetomatis_.
 - Does ferritin stimulate endocytosis in _M. mycetomatis_? Is _M. mycetomatis_ siderophore able to enter human immune cells?
 
-### Hyp 6: Oxidized lipids - leukotriene-like and endocannabinoid-like compounds manipulate neutrophil and macrophages response and pain perception 
+### Hyp 6: Oxidized lipids I - various lipid compounds manipulate neutrophil and macrophages response and pain perception 
 
 It is notable that a mycetoma grain is both lipid-rich and is the site of both melanization and attack by ROS generation. This might create an environment where the lipid molecules can be modified into bioactive lipid compounds, albeit in a pretty chaotic chemical environment. Unfortunately, I have so far failed to identify any detailed studies of the lipid species created by _M. mycetomatis_ or similar fungi, but it is common in general for filamentous fungi to incorporate long-chain polyunsaturated fatty acids like arachidonic and linoleic acid in their cell membranes and for use in their own signaling pathways ([Lin and Peng 2025](https://doi.org/10.1080/21505594.2025.2561826)). Various types of oxylipins can be created by pathogenic fungi using oxygenases, producing eicosanoids from arachidonic acid precursors that have action against mammalian systems or jasmonic acid-type compounds from linoleic acid with activity against plants ([Fischer and Keller 2016](https://doi.org/10.1007/s12275-016-5620-z). Similar reactions could be made directly by the various ROS species present at the interface between immune cells and _M. mycetomatis_ cell walls, or catalyzed by oxygenases expected to be present for melanization, such as cytochrome P450s (heme containing) or laccases (multicopper active site).
 
@@ -91,7 +91,7 @@ TO DO:
 - Clinical question: have systematic trials with combination therapy of antifungal and COX2 inhibitors been tested, as suggested by the case study reported by [Dupont et al. 2016](https://doi.org/10.1016/j.mycmed.2016.03.003)? NOTE: related case study with sporotrichosis here ([Seibert et al. 2022](https://doi.org/10.1016/j.riam.2022.01.003)), but I can't get the paper.
 - Quite a few existing drugs are available to modify these pathways and enzymes, but we would probably need a good mammalian _in vivo_ disease model with lipidomics support to design quality studies.
 
-### Hyp 7: Oxidized lipids - macrophage becomes foam cell-like
+### Hyp 7: Oxidized lipids II - macrophage becomes foam cell-like
 
 Macrophages and some other cell types are known to be transformed into a phenotype characterized by reduced motility and an extensive collection intracellular lipid bodies, known as foam cells for their histological appearance. These cells are well known as major contributors to arterial plaque development in atherosclerosis, but are also found to contribute to the pathology of Alzheimer's disease and diabetes. Interestingly, tuberculosis granulomas also create foam cells that include mycolic acid, a very long lipid that comes from the pathogen, as opposed to the cholesterol accumulation derived from oxidized LDL particles typically found in foam cells during atherosclerosis ([Florance and Ramasubbu 2022](https://doi.org/10.3390/ijms24010589)).
 
