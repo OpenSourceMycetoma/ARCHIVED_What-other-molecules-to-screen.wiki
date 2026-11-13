@@ -113,11 +113,16 @@ It is suggested that _Madurella mycetomatis_ is normally a soil fungus, gaining 
 TO DO:
 - Identify any multicopper phenoloxidases secreted by _M. mycetomatis_, especially those induced in the grains. Test effect of recombinant enzymes on human or mouse peripheral blood mononuclear cells.
 - The cystine-rich peptide PhenolOxidase Inhibitor (**POI**) from housefly is endogenously conjugated with dopamine and inhibits phenoloxidase ([Daquinag et al. 1999](https://doi.org/10.1021/bi9819834)), should test this and search for related peptides.
-- Nasty chemicals like cyanide and azide are known to inhibit copper enzymes, but are there any related compounds with less-broad toxicity for testing?
+- Highly potent chemicals like cyanide and azide are known to inhibit copper enzymes in general, as well as the azole class of antifungals that target the P450 enzyme lanosterol 14α-demethylase. For the azole molecules that work against _M. mycetomatis_, how much is due to their known function as ergosterol disruptors vs any additional activity against other classes of multicopper enzymes.   
 
 
-### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metablites in humans
-saponin degrdation enzymes, bcspl1 induce hr
+### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metabolites in humans
+
+Necrotrophic fungal and bacterial microbes don't always wait for plants to die on their own, but can sometimes secrete effector molecules that encourage it. 
+
+saponin degradation enzymes, bcspl1 induce hr
+
+
 ### Hyp 10: Symbiotic lifestyle - calcium signalling of others from common symbiotic signaling pathway manipulates immune response
 Ca++ pulses
 ### Hyp 11: Symbiotic lifestyle - glycosaminoglycan is shared target of plant symbiosis and mammealian fungal recognition
