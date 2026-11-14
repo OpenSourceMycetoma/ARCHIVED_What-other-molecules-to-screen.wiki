@@ -118,12 +118,14 @@ TO DO:
 
 ### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metabolites in humans
 
-Necrotrophic fungal and bacterial microbes don't always wait for plants to die on their own, but can sometimes secrete effector molecules that encourage it. 
+Necrotrophic fungal and bacterial microbes don't always wait for plants to die on their own, but can sometimes secrete effector molecules that encourage it. Commonly, they use the plant's own defense against itself, triggering its "hypersensitive response," which is a localized programmed cell death that generates large amounts of reactive oxygen species in an attempt to kill/starve the invading microbes and is typically very effective against biotrophic pathogens that feed on live plant tissues. However, if a pathogen can survive the ROS burst and secretes appropriate enzymes to metabolize/clear the remaining oxidized tissue lesion, the response backfires and gives the necrotrophic organism an ample supply of dead biomass to feed on. There are a large variety of known hypersensitive response effector molecules, and they can work by activating both specific resistance pathways, typically from species-specific "R" genes that encode a LRR-containing immune receptor, or working on shared parts of the signalling pathway to induce and/or modulate the response ([Shao et al. 2021](https://doi.org/10.3389/fpls.2021.687713)).
+
+  
 
 saponin degradation enzymes, bcspl1 induce hr
 
 
 ### Hyp 10: Symbiotic lifestyle - calcium signalling of others from common symbiotic signaling pathway manipulates immune response
 Ca++ pulses
-### Hyp 11: Symbiotic lifestyle - glycosaminoglycan is shared target of plant symbiosis and mammealian fungal recognition
+### Hyp 11: Symbiotic lifestyle - glycosaminoglycan is shared target of plant symbiosis and mammalian fungal recognition
 NOD factors, aggrecan binding GlcNAc, LysM domains
