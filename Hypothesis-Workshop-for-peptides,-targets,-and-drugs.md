@@ -116,11 +116,11 @@ TO DO:
 - Highly potent chemicals like cyanide and azide are known to inhibit copper enzymes in general, as well as the azole class of antifungals that target the P450 enzyme lanosterol 14α-demethylase. For the azole molecules that work against _M. mycetomatis_, how much is due to their known function as ergosterol disruptors vs any additional activity against other classes of multicopper enzymes.   
 
 
-### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metabolites in humans
+### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathways or basic metabolites in humans
 
 Necrotrophic fungal and bacterial microbes don't always wait for plants to die on their own, but can sometimes secrete effector molecules that encourage it. Commonly, they use the plant's own defense against itself, triggering its "hypersensitive response," which is a localized programmed cell death that generates large amounts of reactive oxygen species in an attempt to kill/starve the invading microbes and is typically very effective against biotrophic pathogens that feed on live plant tissues. However, if a pathogen can survive the ROS burst and secretes appropriate enzymes to metabolize/clear the remaining oxidized tissue lesion, the response backfires and gives the necrotrophic organism an ample supply of dead biomass to feed on. There are a large variety of known hypersensitive response effector molecules, and they can work by activating both specific resistance pathways, typically from species-specific "R" genes that encode a LRR-containing immune receptor, or working on shared parts of the signalling pathway to induce and/or modulate the response ([Shao et al. 2021](https://doi.org/10.3389/fpls.2021.687713)).
 
-  
+We assume that _Madurella mycetomatis_ and the other causative organisms of mycetoma secrete enzymes and effector molecules primarily for life as a soil necrotroph, putting molecules into their local environment that might have evolved to trigger the hypersensitive response of nearby plant tissues or to control competing populations of soil microbes. These effectors might simply also affect human immune responses as well as their intended targets, a situation that would be more likely for evolutionary ancient signaling pathways or shared metabolites. 
 
 saponin degradation enzymes, bcspl1 induce hr
 
